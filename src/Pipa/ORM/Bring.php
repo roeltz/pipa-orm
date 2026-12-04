@@ -7,7 +7,7 @@ class Bring extends ORMCriteria implements Criterion {
 	private $parent;
 	public $property;
 	
-	function __construct($property, ORMCriteria $parent = null) {
+	function __construct($property, ?ORMCriteria $parent = null) {
 		$this->property = $property;
 		$this->parent = $parent;
 		$broughtClass = $parent->getDescriptor()->getRelationClass($property);

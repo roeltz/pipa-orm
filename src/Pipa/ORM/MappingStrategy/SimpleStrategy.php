@@ -58,7 +58,7 @@ class SimpleStrategy implements MappingStrategy {
 		$entity->getDataSource()->delete($entity->getInstanceCriteria());
 	}
 	
-	function expand(ORMCriteria $criteria, array &$optional = null) {
+	function expand(ORMCriteria $criteria, ?array &$optional = null) {
 		return $criteria;
 	}
 

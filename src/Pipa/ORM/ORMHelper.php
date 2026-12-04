@@ -129,7 +129,7 @@ abstract class ORMHelper {
 		return $fields;
 	}
 
-	static function getCastInformation(Descriptor $descriptor, array $record, array $properties = null, $partial = false) {
+	static function getCastInformation(Descriptor $descriptor, array $record, ?array $properties = null, $partial = false) {
 		$values = array();
 		$innerRecord = array();
 		$bring = array();
@@ -180,7 +180,7 @@ abstract class ORMHelper {
 		return array($values, $innerRecord, $bring, $unset);
 	}
 
-	static function getPersistedValues(Entity $object, $isUpdate = false, array $properties = null) {
+	static function getPersistedValues(Entity $object, $isUpdate = false, ?array $properties = null) {
 		$values = array();
 		$descriptor = $object->getDescriptor();
 		if (!$properties) $properties = $descriptor->persisted;

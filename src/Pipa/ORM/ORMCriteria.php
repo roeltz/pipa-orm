@@ -197,7 +197,7 @@ class ORMCriteria extends CriteriaDecorator {
 		return $result;
 	}
 
-	protected function processSingle(array $record, Entity $instance = null) {
+	protected function processSingle(array $record, ?Entity $instance = null) {
 		if (!$instance) {
 			$class = $this->resolveClass($record);
 			$instance = new $class;

@@ -13,7 +13,7 @@ class NormalizedInheritanceStrategy extends RelationalStrategy {
 		
 	}
 		
-	function expand(ORMCriteria $criteria, array &$optional = null) {
+	function expand(ORMCriteria $criteria, ?array &$optional = null) {
 		$criteria = parent::expand($criteria);
 		
 		return $criteria;

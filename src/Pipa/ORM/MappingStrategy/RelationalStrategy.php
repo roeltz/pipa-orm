@@ -20,7 +20,7 @@ class RelationalStrategy extends SimpleStrategy {
 
 	protected $collectionCache;
 	
-	function expand(ORMCriteria $criteria, array &$optional = null) {
+	function expand(ORMCriteria $criteria, ?array &$optional = null) {
 		$self = $this;
 		$descriptor = $criteria->getDescriptor();
 		$criteria = clone $criteria;
